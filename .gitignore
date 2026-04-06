@@ -361,10 +361,3 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
-Binaries/
-DerivedDataCache/
-Intermediate/
-Saved/
-.vs/
-*.VC.db
-*.sln
